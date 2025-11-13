@@ -1,0 +1,2 @@
+# Python依赖
+locust>=2.0.0
